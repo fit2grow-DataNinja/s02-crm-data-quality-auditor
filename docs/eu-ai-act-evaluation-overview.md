@@ -1,15 +1,5 @@
 # EU AI Act evaluation overview — S02 Variant 1
 
-**Record ID:** S02-EUAI-OVERVIEW-V1-2026-11-24  
-**Document status:** Accepted by the portfolio owner for the documented MVP scope on 24 November 2026; reformatted to the new overview structure on 11 December 2026  
-**Assessment status:** Retrospective preliminary screening  
-**Assessment date:** 24 November 2026  
-**Assessed system:** S02 CRM Data Quality & Freshness Auditor — Variant 1  
-**Audience:** Managers, decision-makers, and reviewers  
-**Shared use-case intake:** No separate completed Tier 1 intake is present in this solution repository. Case context below is drawn from the existing EU screening and assessment records.  
-**Detailed assessment:** [EU AI Act retrospective assessment](eu-ai-act-retrospective-assessment.md) · [EU AI Act project screening record](eu-ai-act-project-screening-record.md)  
-**Legal snapshot recorded in the assessment:** Regulation (EU) 2024/1689, consolidated EUR-Lex text dated 27 July 2026, including Regulation (EU) 2026/1744. This overview does not refresh that legal review.
-
 > This is a concise, business-facing view of a self-directed portfolio assessment. It is not legal advice, an independent audit, a compliance determination, or approval to deploy. The linked records contain the provision-level rationale, evidence, open issues, and legal-source traceability.
 
 ## 1. Document and assessment details
@@ -29,34 +19,35 @@
 
 ## 2. Executive summary — one page
 
+This page summarizes the decision-relevant findings in §5. It is the quick read; §5 provides the supporting detail.
+
 ### Headline / Recommendation
 
-**Keep S02 Variant 1 within its synthetic-data, read-only portfolio demonstration boundary; do not expand to real data, customer use, or production based on this assessment.**
+**Keep S02 Variant 1 within its synthetic-data, read-only portfolio demonstration boundary; require a fresh review before any broader use.**
 
 ### Context
 
-S02 demonstrates selected CRM data-quality checks using deterministic Python rules, with a hosted generative model explaining report content. The assessment covers the documented Variant 1 portfolio demonstration, not an organizational deployment. Broader use would change the data, actors, and operating context that underpin the current screening.
+S02 demonstrates CRM data-quality checks using deterministic Python rules, with a hosted generative model explaining report content. This review covers the documented portfolio demonstration only, not an organizational deployment. Any broader use would change the facts and actors on which the screening rests.
 
 ### Key Evidence (3–5 points)
 
-- The reported synthetic run covered **202 contacts and 121 deals**, producing **92 provisional medium-severity missing-owner review flags**; these are not confirmed business errors.
-- No Article 5 prohibited practice or Article 6 / Annex I or III high-risk use was identified for the documented purpose.
-- Article 50(1) direct-interaction and Article 50(2) output-marking questions remain open; the exact hosted model/provider configuration and some operator roles are unresolved.
+- A reported synthetic run covered **202 contacts and 121 deals**, producing **92 provisional medium-severity missing-owner review flags**; these are not confirmed business errors.
+- No Article 5 prohibited practice or Article 6 / Annex I or III high-risk use was identified for the documented purpose; this is a preliminary, purpose-specific screen.
+- Article 50(1) direct-interaction and Article 50(2) output-marking questions remain open; the interface, operator roles, and hosted model/provider configuration are not fully established.
 - The system is documented as **synthetic-data only and read-only**. The planned SEC-001 sensitivity/approval gate is not implemented or tested.
-- No independent legal review, company decision, or external audit is recorded; no real-data privacy assessment is included.
+- No independent legal review or organizational decision is recorded; real-data privacy and explanation quality have not been assessed.
 
 ### Risks & Trade-Offs
 
-The current result depends on the stated purpose, synthetic data, and non-production boundary. Changes to intended use, organizational roles, data, model/provider, or deployment may change the analysis. The evidence does not establish privacy readiness for real data, provider compliance, output marking, or explanation quality.
+The present screening does not establish that all EU AI Act duties are inapplicable or that the system is ready for real data or deployment. Preserving the demo boundary limits immediate use; broader use requires resolving role and Article 50 questions and obtaining appropriate privacy, legal, and control evidence.
 
 ### Decision / Next Steps
 
-**Decision:** Retain the bounded portfolio demonstration; prohibit real/sensitive data and customer or production use on this assessment alone.  
-**Decision owner:** Portfolio owner.  
-**Next owners:** Portfolio owner to maintain scope and resolve system/model facts; any prospective deploying organization and qualified reviewers to reassess before broader use.  
-**Deadline:** Before any real-data, customer, production, or organizational use.  
-**Gate:** Reassess roles, Article 50 duties, model/data handling, privacy, and required controls before expansion.
-
+**Decision recorded:** The portfolio owner accepted the bounded demonstration scope on 24 November 2026.  
+**What to do now:** Maintain the synthetic-only, read-only restriction.  
+**Owners:** Portfolio owner to maintain scope and resolve system/model facts; any prospective deploying organization to commission a fresh assessment with qualified legal and privacy review.  
+**Timing:** Before any real-data, customer, production, or organizational use; no calendar deadline is recorded.  
+**Entry gate:** Resolve actors and model configuration, assess applicable Article 50 duties and data handling, and implement/test the required data gate before expansion.
 ## 3. System and use at a glance
 
 | Item | Documented assessment context |
