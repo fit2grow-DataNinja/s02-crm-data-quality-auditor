@@ -48,8 +48,8 @@ See [security status](docs/security.md) for the current data-handling boundary.
 
 The preliminary EU AI Act screen is complete for the documented synthetic MVP scope. The NIST AI RMF retrospective dispositions all 72 Core subcategories. Both are portfolio-level analyses; neither is an organizational compliance assessment.
 
-- **EU AI Act:** [Business-facing overview and status](docs/eu-ai-act-evaluation-overview-status.md) · [Project-screening record](docs/eu-ai-act-project-screening-record.md) · [Retrospective assessment](docs/eu-ai-act-retrospective-assessment.md)
-- **NIST AI RMF:** [Business-facing overview and status](docs/nist-ai-rmf-evaluation-overview-status.md) · [Project assessment record](docs/nist-ai-rmf-project-assessment-record.md) · [Retrospective assessment](docs/nist-ai-rmf-retrospective-assessment.md)
+- **EU AI Act:** [Business-facing overview and status](docs/eu-ai-act-evaluation-overview.md) · [Project-screening record](docs/eu-ai-act-project-screening-record.md) · [Retrospective assessment](docs/eu-ai-act-retrospective-assessment.md)
+- **NIST AI RMF:** [Business-facing overview and status](docs/nist-ai-rmf-evaluation-overview.md) · [Project assessment record](docs/nist-ai-rmf-project-assessment-record.md) · [Retrospective assessment](docs/nist-ai-rmf-retrospective-assessment.md)
 
 NIST Target Profile entries are proposed portfolio targets, not company-agreed goals. The detailed NIST retrospective remains a draft for review.
 
