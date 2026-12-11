@@ -11,7 +11,7 @@
 **Source status checked:** 24 November 2026; NIST reports that AI RMF revision is in progress. Recheck the official source baseline before a future reassessment.  
 **Related project:** [S02 CRM Data Quality Auditor — Variant 1](https://github.com/fit2grow-DataNinja/s02-crm-data-quality-auditor)  
 **Detailed outcome assessment:** [NIST AI RMF retrospective assessment — S02 Variant 1](nist-ai-rmf-retrospective-assessment.md)  
-**Business-facing summary:** [NIST AI RMF evaluation overview and status — S02 Variant 1](nist-ai-rmf-evaluation-overview-status.md)
+**Business-facing summary:** [NIST AI RMF evaluation overview and status — S02 Variant 1](nist-ai-rmf-evaluation-overview.md)
 
 > This repository-created record applies a voluntary risk-management framework to a bounded portfolio MVP. It is not NIST-issued, a legal assessment, a maturity rating, certification, compliance determination, organizational risk acceptance, or proof that controls operate effectively.
 
