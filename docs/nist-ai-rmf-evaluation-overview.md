@@ -1,15 +1,5 @@
 # NIST AI RMF evaluation overview — S02 Variant 1
 
-**Record ID:** S02-NIST-OVERVIEW-V1-2026-11-24  
-**Document status:** Accepted by the portfolio owner for the stated portfolio purpose on 24 November 2026; reformatted to the new overview structure on 11 December 2026  
-**Assessment status:** Retrospective portfolio assessment; bounded scope. The detailed retrospective remains marked draft for review.  
-**Assessment date:** 24 November 2026  
-**Assessed system:** S02 CRM Data Quality & Freshness Auditor — Variant 1  
-**Audience:** Managers, decision-makers, reviewers, and portfolio visitors  
-**Shared use-case intake:** No separate completed Tier 1 intake is present in this solution repository. Case context below is drawn from the existing NIST project assessment and retrospective.  
-**Detailed assessment:** [NIST AI RMF retrospective assessment](nist-ai-rmf-retrospective-assessment.md) · [NIST AI RMF project assessment record](nist-ai-rmf-project-assessment-record.md)  
-**Framework baseline:** NIST AI RMF 1.0 (NIST AI 100-1, 2023); NIST AI 600-1 used as partial input for the generative explanation component.
-
 > This is a business-facing summary of a self-directed portfolio assessment using a voluntary NIST framework. It is not a NIST determination, legal assessment, maturity rating, certification, independent audit, compliance conclusion, or approval to deploy. The linked retrospective contains the full outcome analysis, evidence limitations, and source traceability.
 
 ## 1. Document and assessment details
@@ -29,34 +19,35 @@
 
 ## 2. Executive summary — one page
 
+This page summarizes the decision-relevant findings in §5. It is the quick read; §5 provides the supporting detail.
+
 ### Headline / Recommendation
 
-**Retain Variant 1 as a synthetic-data portfolio demonstration only; do not use real or sensitive CRM data, deploy for customers or in production, or rely on AI explanations as verified findings.**
+**Retain Variant 1 as a synthetic-data portfolio demonstration only; require evidence and accountable organizational review before any expansion.**
 
 ### Context
 
-S02 demonstrates selected CRM data-quality checks with deterministic Python rules and AI-assisted explanations. The NIST assessment covers Variant 1 at its documented MVP stage, not an organizational deployment or the hosted model provider’s controls. Expansion requires relevant evidence and accountable organizational input.
+S02 demonstrates CRM data-quality checks with deterministic Python rules and AI-assisted explanations. The NIST assessment covers the documented Variant 1 MVP, not an organizational deployment or the hosted model provider’s controls. The detailed retrospective remains draft for review.
 
 ### Key Evidence (3–5 points)
 
 - All **72 Core subcategories** have a disposition: **6 Main focus, 8 Sub-focus, 41 not selected for this MVP stage with rationale, and 17 unable to assess** because relevant evidence was unavailable.
-- The reported synthetic demonstration used **202 contacts and 121 deals** and produced **92 provisional missing-owner review flags**; these are not confirmed errors and do not establish real-CRM performance.
+- The reported synthetic run used **202 contacts and 121 deals** and produced **92 provisional missing-owner review flags**; these are not confirmed errors or evidence of real-CRM performance.
 - Python determines findings; the hosted model explains report content. Explanation faithfulness and completeness have not been independently evaluated.
 - The project reports **11 passing regression tests** from a user-run local test; the assessment did not rerun them. SEC-001 sensitivity tagging, fail-closed handling, and manual approval are planned but not implemented or tested.
-- Target Profile entries are proposed portfolio targets, not company-agreed goals or organizational risk acceptance.
+- Target Profile entries are proposed portfolio targets. No company-agreed target or organizational risk acceptance is recorded.
 
 ### Risks & Trade-Offs
 
-Evidence supports only the bounded synthetic demonstration. Real-data privacy/provider handling, production security, operational monitoring, and formal human review have not been assessed. The current portfolio decision preserves the demonstration boundary while leaving organizational and deployment questions open.
+Evidence supports only the bounded synthetic demonstration. Real-data privacy and provider handling, production security, operational monitoring, and formal human review have not been assessed. The 17 unable-to-assess outcomes are evidence gaps, not negative findings; the 41 not selected outcomes reflect this MVP’s scope, not absence of risk.
 
 ### Decision / Next Steps
 
-**Decision:** Retain the synthetic-only, read-only portfolio demonstration; no real/sensitive data, production/customer deployment, CRM write-back, or sole reliance on AI explanations.  
-**Decision owner:** Portfolio owner.  
-**Next owners:** Portfolio owner for explanation evaluation and the data gate; prospective deploying organization for operational roles and review processes.  
-**Deadline:** Before any real-data or organizational use.  
-**Gate:** New context-specific assessment with relevant company representatives and an accountable decision-maker.
-
+**Decision recorded:** Retain the synthetic-only, read-only demonstration; do not use real or sensitive data, deploy for customers or in production, write back to CRM, or treat AI explanations as verified findings.  
+**What to do now:** Maintain this boundary and evaluate explanation quality; define and test SEC-001 before considering real data.  
+**Owners:** Portfolio owner for project actions; any prospective deploying organization for operational roles, privacy/provider review, and accountable risk decisions.  
+**Timing:** Before real-data or organizational use; no calendar deadline is recorded.  
+**Entry gate:** Conduct a new context-specific assessment with relevant company representatives and an accountable decision-maker.
 ## 3. System and use at a glance
 
 | Item | Documented assessment context |
