@@ -4,6 +4,10 @@ A completed **synthetic-data portfolio MVP** demonstrating deterministic CRM dat
 
 This repository contains the Variant 1 implementation. The portfolio-level use case compares it with a separate ChatGPT Skill implementation.
 
+## Portfolio documentation lifecycle
+
+The [AI Governance Documentation Lifecycle](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle) describes the shared process for changes that affect reusable methods, templates, or cross-repository claims. This repository remains authoritative for S02 implementation and project evidence; see the [applied-solution process guide](https://github.com/fit2grow-DataNinja/ai-governance-documentation-lifecycle/blob/main/repository-processes/applied-solution-repositories.md).
+
 ## Relationship to the AI Enablement Method
 
 This MVP predates the AI Enablement Method and has **not** been assessed under that method. Separate retrospective portfolio assessments apply the EU AI Act and NIST AI RMF to Variant 1 as documented. They are bounded learning artifacts, not an organizational assessment, legal opinion, or proof that controls operate effectively. The [repository map](https://github.com/fit2grow-DataNinja/ai-enablement-method/blob/main/REPOSITORY-MAP.md) explains how this project repository fits into the wider AI-enablement structure.
