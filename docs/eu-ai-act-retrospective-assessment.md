@@ -9,14 +9,14 @@
 **Legal source snapshot:** Regulation (EU) 2024/1689, consolidated EUR-Lex text dated 27 July 2026, including Regulation (EU) 2026/1744; verify the authentic Official Journal texts and EUR-Lex for later amendments before applying to a real deployment.  
 **Working method:** [EU AI Act project-evaluation matrix](https://github.com/fit2grow-DataNinja/ai-governance-frameworks/blob/main/working-documents/eu-ai-act-project-evaluation-matrix.md) (reviewed 23 November 2026; working draft, pre-v1.0) and [project-screening record template](https://github.com/fit2grow-DataNinja/ai-governance-frameworks/blob/main/working-documents/project-screening-record-template.md).  
 **Solution repository:** [S02 CRM Data Quality & Freshness Auditor — Variant 1](https://github.com/fit2grow-DataNinja/s02-crm-data-quality-auditor)  
-**Business-facing summary:** [EU AI Act evaluation overview and status — S02 Variant 1](eu-ai-act-evaluation-overview-status.md)
+**Business-facing summary:** [EU AI Act evaluation overview and status — S02 Variant 1](eu-ai-act-evaluation-overview.md)
 **Structured project-screening record:** [EU AI Act project-screening record — S02 Variant 1](eu-ai-act-project-screening-record.md)
 
 > This is a bounded, repository-authored learning assessment of the documented synthetic-data MVP. It is not legal advice, a legal classification, a compliance determination, or proof that any operator has met an obligation. Results are preliminary and depend on the stated facts, role, system boundary, jurisdiction, and legal snapshot.
 
 ## How to use this record
 
-For the concise, decision-oriented status and audience-specific summary, start with the [business-facing EU AI Act evaluation overview](eu-ai-act-evaluation-overview-status.md). It summarizes the current portfolio decision, screening outcomes, priority questions, and review limitations.
+For the concise, decision-oriented status and audience-specific summary, start with the [business-facing EU AI Act evaluation overview](eu-ai-act-evaluation-overview.md). It summarizes the current portfolio decision, screening outcomes, priority questions, and review limitations.
 
 The [project-screening record](eu-ai-act-project-screening-record.md) is the structured project-level record of system facts, operator roles, screening results, and follow-up. This retrospective assessment provides the expanded rationale, evidence analysis, legal-source snapshot, and limitations behind that record and the overview. The overview links to this retrospective assessment; it does not need a separate direct link to the screening record.
 
@@ -46,7 +46,7 @@ The AI Act defines provider and deployer roles in Article 3 and addresses certai
 
 ## 3. Screening results
 
-Use the same status meanings as the [business-facing overview](eu-ai-act-evaluation-overview-status.md):
+Use the same status meanings as the [business-facing overview](eu-ai-act-evaluation-overview.md):
 
 - **Not identified on documented purpose** — the documented purpose and context were compared with a specific provision and no match was found. This preliminary result is provision-specific and does not mean the EU AI Act as a whole is inapplicable.
 - **Current functionality excludes this function** — the documented functionality of this version does not include the function being screened; reassess if functionality or end use changes.
